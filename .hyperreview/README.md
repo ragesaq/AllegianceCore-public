@@ -4,6 +4,25 @@ One folder per cross-family review, newest first. Each folder holds the reviewer
 `receipt.md`. The reviewer's activity logs and wrapper state stay on the reviewing host (`GROUND_RULES.md` rule 3), and
 `.gitignore` keeps them out. The route is set in `AGENTS.md`, "Cross-family review route".
 
+## 2026-11-29: PR #23 VR HUD layer 4 (the zones), round 7
+
+- Record: [summary](patch-review-2026-11-29T00-00-00Z-allegiancecore-vr-hud-zones-r7/summary.md), [receipt](patch-review-2026-11-29T00-00-00Z-allegiancecore-vr-hud-zones-r7/receipt.md)
+- The committed summary is the reviewer's text, unchanged. The receipt is Port's path-free record of the launch.
+- Delta patch review of `6472e52..d829885` (the fix for round 6's first finding), head `d829885`, tree `22e18f6`, in a
+  standalone clone with no remote. Reviewer `deepseek-v4.1-flash` via OpenCode Go at `high`, explicit selection,
+  matrix 4.14.0.
+- Verdict: PASS-WITH-CONDITIONS. The reviewer traced the pane-apart flag: it is set on every HUD pass before the one
+  draw that reads it, never stale after leaving VR or switching skin, and in a zoned frame the notices stay inside
+  their cut-out across the accepted scale range.
+  1. Low (two counts in the note's evidence did not match the run: the whole suite also had 8 network transport
+     failures, and the mutant total named two new mutants where the commit ran three): agreed, corrected in the note.
+     The suite line now names the transport tests, which cannot open a socket on this host. The mutant line says
+     that "zoned ignored" is round 5's "notices at the foot in VR" run again on the new code, so the total rises by
+     two, to 33.
+  2. Low, latent (the game sets the pane-apart flag on Classic's renderer only; Modern draws through its own
+     instance): agreed, not reachable today because the zones need Classic. Recorded beside the known wiring gap.
+- Only records changed, so there is no round 8.
+
 ## 2026-11-27: PR #23 VR HUD layer 4 (the zones), round 6
 
 - Record: [summary](patch-review-2026-11-27T08-40-00Z-allegiancecore-vr-hud-zones-r6/summary.md), [receipt](patch-review-2026-11-27T08-40-00Z-allegiancecore-vr-hud-zones-r6/receipt.md)
