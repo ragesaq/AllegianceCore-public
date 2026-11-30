@@ -14,10 +14,12 @@ One folder per cross-family review, newest first. Each folder holds the reviewer
 - Verdict: PASS-WITH-CONDITIONS. Round 5's findings are fixed, and the pane leaves the HUD image in exactly the
   frames that draw it from its own image.
   1. Low (the notices stay above the pane's place in every VR eye frame, also when the HUD is one panel, with no
-     cut-outs): confirmed, recorded as a known gap, not changed. In that fallback (another skin, or an image size
-     the zones do not hold) and with no target, the mouse-stick indicator and the leader and commandee lines sit
-     part way up the panel instead of at its foot. The head was in ragesaq's headset when the finding came in, so
-     the fix, gating the placement on the frame being zoned, waits for his look rather than moving the head under it.
+     cut-outs): confirmed. In that fallback (another skin, or an image size the zones do not hold) and with no
+     target, the mouse-stick indicator and the leader and commandee lines sat part way up the panel instead of at its
+     foot. First recorded as a known gap, because the head was in ragesaq's headset; fixed afterwards at ragesaq's
+     direction ("Fix it now"): `HudRenderer.NoticesAbovePane` now takes whether the frame is zoned (the
+     pane-apart flag) instead of whether it is a VR eye frame. A test checks the one-panel case; three mutants
+     (zoned ignored, any VR eye frame taken as zoned, always above) each fail a test. Round 7 reviews the fix.
   2. Low (the tests pin the helpers, not the game's wiring of the pane-apart flag, the dense image and the
      density transform): agreed. The note's evidence now says that wiring is read and probed in a VR run, not
      tested.
