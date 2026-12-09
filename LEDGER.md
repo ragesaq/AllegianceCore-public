@@ -11,6 +11,7 @@ Format: `- YYYY-MM-DD — owner — what was finished [node-id] (PR #n)` — or
 
 ---
 
+- 2026-12-08 — ragesaq — A usable VR HUD: the HUD in each eye image, depth-tested markers, Classic's ring gauge 10 m out and the flat HUD's elements in zones at 2 m [ragesaq-010] (PR #23)
 - 2026-11-26 — ragesaq — A joystick button recenters the seated VR view, waiting briefly for tracking [ragesaq-014] (PR #18)
 - 2026-11-26 — ragesaq — Target center picks the object nearest the nose by angle, as native does [ragesaq-013] (PR #16)
 - 2026-11-26 — ragesaq — Joystick bindings for a split HOTAS, ported from native's input map, with per-device profiles [ragesaq-006] (PR #14)
