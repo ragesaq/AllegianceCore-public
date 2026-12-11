@@ -246,7 +246,7 @@
       "owner": "ragesaq",
       "status": "active",
       "needs": [],
-      "next": "PR #26 (branch port/aspnet-10.0.16, Port), head acc31c9 reviewed in chartered round 2 by gpt-6.2-sol high: WARN, insufficient-evidence, no charter blocker, an evidence hold (.hyperreview/README.md). Port supplies resolved package versions (C1 to C3) and runtime-pack evidence from the SDK 10.0.405 publish paths (C4, C5), then requests a recheck. Merging #26 needs ragesaq's approval. PR #25 waits on #26, because master's build fails until it merges.",
+      "next": "PR #26 (branch port/aspnet-10.0.16, Port): round 2 by gpt-6.2-sol high was WARN, an evidence hold. ragesaq chose SDK 10.0.404 evidence over a 10.0.405 download; Port committed it (.hyperreview/evaluations/pr26-restore-evidence.md) and requests a recheck. Merging #26 needs ragesaq's approval. PR #25 waits on #26, because master's build fails until it merges.",
       "links": [
         ".hyperreview/README.md"
       ],
