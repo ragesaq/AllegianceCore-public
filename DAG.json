@@ -239,6 +239,18 @@
         "knowledge/joystick-input.md"
       ],
       "updated": "2026-11-26"
+    },
+    {
+      "id": "ragesaq-015",
+      "title": "Remove ASP.NET Core advisory GHSA-rqwp-67g9-2w53 (CVE-2026-136568) from builds and images",
+      "owner": "ragesaq",
+      "status": "active",
+      "needs": [],
+      "next": "PR #26 (branch port/aspnet-10.0.16, Port) raises the ASP.NET Core packages to 10.0.16, the SDK pins to 10.0.405 and the Lobby image to aspnet:10.0.16. Charter .hyperreview/charters/aspnet-10.0.16.md. Next: chartered round 1 by gpt-6.2-sol high (ragesaq's choice for #26), then ragesaq's merge approval of #26. PR #25 waits on this, because master's build fails until #26 merges.",
+      "links": [
+        ".hyperreview/README.md"
+      ],
+      "updated": "2026-12-11"
     }
   ]
 }

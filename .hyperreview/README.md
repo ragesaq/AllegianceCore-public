@@ -4,6 +4,27 @@ One folder per cross-family review, newest first. Each folder holds the reviewer
 `receipt.md`. The reviewer's activity logs and wrapper state stay on the reviewing host (`GROUND_RULES.md` rule 3), and
 `.gitignore` keeps them out. The route is set in `AGENTS.md`, "Cross-family review route".
 
+## 2026-12-11: PR #26 ASP.NET Core 10.0.16, uncounted response before round 1
+
+- Record: [summary](patch-review-2026-12-11T10-00-00Z-allegiancecore-aspnet-r1-sol/summary.md), [receipt](patch-review-2026-12-11T10-00-00Z-allegiancecore-aspnet-r1-sol/receipt.md)
+- The committed summary is the reviewer's text, unchanged. The receipt is Port's path-free record of the launch.
+- The route in `AGENTS.md` (`deepseek-v4.1-flash` via OpenCode Go) could not launch first: the reviewer runtime's
+  configuration no longer defined the OpenCode Go provider ("Model provider `opencode-go` not found"). Port recorded
+  `escalate-unavailable` on the PR, and ragesaq chose `gpt-6.2-sol` at `high` for PR #26 only.
+- Patch review of `f110c8fd..f2f48545`, head `f2f4854`, tree `80e5bec`, in a standalone clone with no remote.
+  Reviewer `gpt-6.2-sol` via OpenAI at `high`, explicit selection, matrix 4.15.0.
+- Verdict: WARN, `charterVerdict: insufficient-evidence`. HyperReview's review charter contract (installed with
+  plugin 0.56.0) requires a committed charter bound to the request, so this exchange does not count as round 1.
+  The charter is now [`charters/aspnet-10.0.16.md`](charters/aspnet-10.0.16.md), sha256 `c27ed89b6c9aec3a171eaf0d4e2bc621b647afe3b03aff9127f456d5925202ec`.
+  1. High (the Lobby image still pins `aspnet:10.0.14`, inside the affected range): agreed and fixed. The Lobby
+     final stage is now `aspnet:10.0.16`. The same check found a wider gap: every SDK pin named 10.0.403, which
+     bundles the 10.0.14 runtime, and the Server's native AOT build compiles in the runtime packs at the SDK's
+     `LatestRuntimeFrameworkVersion` (read from the SDK's `Microsoft.NETCoreSdk.BundledVersions.props`). CI, the
+     three release jobs, the Browser, Lobby and Server Dockerfiles and the setup documents now name SDK 10.0.405,
+     which Microsoft's release metadata lists with the 10.0.16 runtime.
+  - Dependency note (verify the resolved Forms and Validation versions): the NuGet audit checks the resolved graph,
+    and the solution build reports no NU1903 after the change.
+
 ## 2026-11-29: PR #23 VR HUD layer 4 (the zones), round 7
 
 - Record: [summary](patch-review-2026-11-29T00-00-00Z-allegiancecore-vr-hud-zones-r7/summary.md), [receipt](patch-review-2026-11-29T00-00-00Z-allegiancecore-vr-hud-zones-r7/receipt.md)
