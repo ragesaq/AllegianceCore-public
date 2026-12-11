@@ -4,6 +4,23 @@ One folder per cross-family review, newest first. Each folder holds the reviewer
 `receipt.md`. The reviewer's activity logs and wrapper state stay on the reviewing host (`GROUND_RULES.md` rule 3), and
 `.gitignore` keeps them out. The route is set in `AGENTS.md`, "Cross-family review route".
 
+## 2026-12-11: PR #26 ASP.NET Core 10.0.16, round 3 (chartered evidence recheck)
+
+- Record: [summary](patch-review-2026-12-11T18-00-00Z-allegiancecore-aspnet-round3/summary.md), [receipt](patch-review-2026-12-11T18-00-00Z-allegiancecore-aspnet-round3/receipt.md)
+- The committed summary is the reviewer's text, unchanged. The receipt is Port's path-free record of the launch.
+- Chartered evidence recheck of `f110c8fd..c75c55e9`, head `c75c55e`, tree `24514c5`, charter
+  [`charters/aspnet-10.0.16.md`](charters/aspnet-10.0.16.md) sha256 `c27ed89b6c9aec3a` (unchanged). Reviewer
+  `gpt-6.2-sol` via OpenAI at `high`, explicit selection by ragesaq for PR #26, matrix 4.15.0. Inputs: the restore
+  evidence [`evaluations/pr26-restore-evidence.md`](evaluations/pr26-restore-evidence.md) (SDK 10.0.404, by ragesaq's
+  choice not to download 10.0.405) and [`evaluations/pr26-56584018-deval.json`](evaluations/pr26-56584018-deval.json).
+- Verdict: WARN, `charterVerdict: insufficient-evidence`. No charter blocker, no new finding, no open OPERATOR
+  DECISION, no repair round spent.
+  1. Accepted: C1 to C3 for the restore domain, C5, C6, C7, exact-head CI (build-and-test passed on `c75c55e9`).
+  2. Evidence hold on C4 only: which runtime packs SDK 10.0.405 selects in the Browser WebAssembly publish, the
+     Server Linux native AOT publish and the self-contained release packaging. The reviewer asks for a pack manifest
+     or log excerpt from a CI runner on SDK 10.0.405, or an explicit operator ruling that accepts the gap. Waits on
+     ragesaq.
+
 ## 2026-12-11: PR #26 ASP.NET Core 10.0.16, round 2 (chartered)
 
 - Record: [summary](patch-review-2026-12-11T13-00-00Z-allegiancecore-aspnet-round2/summary.md), [receipt](patch-review-2026-12-11T13-00-00Z-allegiancecore-aspnet-round2/receipt.md)
