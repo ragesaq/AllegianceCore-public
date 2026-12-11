@@ -244,9 +244,9 @@
       "id": "ragesaq-015",
       "title": "Remove ASP.NET Core advisory GHSA-rqwp-67g9-2w53 (CVE-2026-136568) from builds and images",
       "owner": "ragesaq",
-      "status": "waiting",
+      "status": "active",
       "needs": [],
-      "next": "PR #26 (branch port/aspnet-10.0.16, Port), head c75c55e reviewed in chartered round 3 by gpt-6.2-sol high: WARN, insufficient-evidence, no charter blocker; only C4 is held, for the runtime packs SDK 10.0.405 selects in the publish paths (.hyperreview/README.md). Waits on ragesaq: accept that gap, or approve a CI step that records those packs. Merging #26 needs ragesaq's approval. PR #25 waits on #26, because master's build fails until it merges.",
+      "next": "PR #26 (branch port/aspnet-10.0.16, Port): ragesaq accepted the round-3 C4 evidence gap as residual risk on 2026-12-11 (.hyperreview/README.md). Port commits a green evaluator report for the exact tree and requests the final chartered recheck from gpt-6.2-sol high. Merging #26 needs ragesaq's approval. PR #25 waits on #26, because master's build fails until it merges.",
       "links": [
         ".hyperreview/README.md"
       ],

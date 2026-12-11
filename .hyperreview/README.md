@@ -18,8 +18,10 @@ One folder per cross-family review, newest first. Each folder holds the reviewer
   1. Accepted: C1 to C3 for the restore domain, C5, C6, C7, exact-head CI (build-and-test passed on `c75c55e9`).
   2. Evidence hold on C4 only: which runtime packs SDK 10.0.405 selects in the Browser WebAssembly publish, the
      Server Linux native AOT publish and the self-contained release packaging. The reviewer asks for a pack manifest
-     or log excerpt from a CI runner on SDK 10.0.405, or an explicit operator ruling that accepts the gap. Waits on
-     ragesaq.
+     or log excerpt from a CI runner on SDK 10.0.405, or an explicit operator ruling that accepts the gap.
+     Ruling: ragesaq accepted the gap as residual risk on 2026-12-11, in Port's working session ("Accept the gap"),
+     over the alternative of a CI step that records the packs. C4 rests on the SDK 10.0.405 pin in every in-scope
+     path and Microsoft's release metadata pairing SDK 10.0.405 with runtime 10.0.16. The charter is unchanged.
 
 ## 2026-12-11: PR #26 ASP.NET Core 10.0.16, round 2 (chartered)
 
