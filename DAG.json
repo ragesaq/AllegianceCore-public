@@ -156,7 +156,7 @@
         ".hyperreview/closeout-review-2026-11-25T11-10-00Z-allegiancecore-vr-m2/summary.md",
         "knowledge/vr-client-survey.md"
       ],
-      "updated": "2026-11-25"
+      "updated": "2026-12-10"
     },
     {
       "id": "ragesaq-009",
@@ -206,13 +206,13 @@
       "owner": "ragesaq",
       "status": "waiting",
       "needs": [],
-      "next": "2026-11-26: ragesaq relayed the upstream author's requirements (tests split so the MonoGame suite does not depend on OpenXR, VR off by default with no loader probing, 0 warnings and green CI, one pull request per milestone and HOTAS separately, three known issues); knowledge/upstream-submission.md lists them and the fork's gaps. ragesaq wants the fork's open pull requests merged first. Raised by ragesaq 2026-11-25 (Port's working session): the upstream author has a Quest 3 and is interested, so the VR work should go back into the upstream project to keep the fork from diverging. Found 2026-11-25: master merges into upstream/master d3268557 with no conflicts (git merge-tree); the VR code is about 1,970 added lines in 23 source and test files plus one solution line, and HyperBench files stay out (AGENTS.md prime rule 3). The upstream author's Jet HUD skin and cockpit study (P1044) fit the VR HUD spec (knowledge/vr-hud-design.md, \"The Jet skin and the cockpit study\"). Next: ragesaq decides how the work goes upstream (who opens the pull request and under which account, and whether before or after the HUD work); no pull request to the upstream repository is opened before that. Owner of the work: Port.",
+      "next": "2026-12-10: the work went upstream by import, not by pull requests from this fork. The upstream author merged fork PRs #7 to #18 into the upstream master on 2026-11-29 (580b213a) and PRs #22 and #23 on 2026-11-30 (66856f1f), with their history, filtered to source, tests and some docs, plus a Linux OpenGL path for the presenter, a radar-list fix and a credit; knowledge/upstream-submission.md, \"The import into the upstream repository\", has the details, Port's 2026-11-29 review of the import and the trap for this fork's next upstream sync (the radar lists after P1100). ragesaq decided on 2026-11-29 that work going upstream carries ragesaq's name (memory/mem-011); an upstream commit on 2026-11-30 (96473f83) maps the addresses to one other than ragesaq's noreply address, an open question for ragesaq. Still open upstream: the guard allowance for the agent account's old address. Earlier: ragesaq relayed the upstream author's requirements on 2026-11-26 (tests split so the MonoGame suite does not depend on OpenXR, VR off by default with no loader probing, 0 warnings and green CI, one pull request per milestone and HOTAS separately, three known issues). Next: ragesaq decides whether the import completes this node (then it closes as done) or whether the requirements still call for work here, such as the test split. No pull request to the upstream repository is opened before that. Owner of the work: Port.",
       "links": [
         "knowledge/upstream-submission.md",
         "knowledge/vr-hud-design.md",
         "knowledge/vr-client-survey.md"
       ],
-      "updated": "2026-11-26"
+      "updated": "2026-12-10"
     },
     {
       "id": "ragesaq-013",

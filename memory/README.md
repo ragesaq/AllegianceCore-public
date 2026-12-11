@@ -35,6 +35,7 @@ repo wins. Report the disagreement and supersede the entry.
 | mem-008 | merge-and-settings-approval | witnessed | 2026-11-24 | Operator decision: agents merge, or change settings, only with the operator's approval for that one change |
 | mem-009 | windows-fast-tier | witnessed | 2026-11-24 | The test-tier runner fails on Windows (no fcntl); about 21 to 23 fast tests fail on master there, some intermittently |
 | mem-010 | stacked-pr-ci | witnessed | 2026-11-25 | A stacked PR gets no Linux build-and-test until it targets master; a base change does not start one, a reopen or push does |
+| mem-011 | upstream-attribution | witnessed | 2026-11-29 | Operator decision: anything that goes upstream carries ragesaq's noreply address as author, never an agent's |
 
 Add a row here in the same pull request that adds the entry file; `tools/check_memory.py` fails if the index and the store drift apart.
 
