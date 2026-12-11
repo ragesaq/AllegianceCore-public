@@ -4,6 +4,24 @@ One folder per cross-family review, newest first. Each folder holds the reviewer
 `receipt.md`. The reviewer's activity logs and wrapper state stay on the reviewing host (`GROUND_RULES.md` rule 3), and
 `.gitignore` keeps them out. The route is set in `AGENTS.md`, "Cross-family review route".
 
+## 2026-12-11: PR #26 ASP.NET Core 10.0.16, round 1 (chartered)
+
+- Record: [summary](patch-review-2026-12-11T11-00-00Z-allegiancecore-aspnet-round1/summary.md), [receipt](patch-review-2026-12-11T11-00-00Z-allegiancecore-aspnet-round1/receipt.md)
+- The committed summary is the reviewer's text, unchanged. The receipt is Port's path-free record of the launch.
+- Chartered patch review of `f110c8fd..8582b2f6`, head `8582b2f`, tree `91b0227`, charter
+  [`charters/aspnet-10.0.16.md`](charters/aspnet-10.0.16.md) sha256 `c27ed89b6c9aec3a`. Reviewer `gpt-6.2-sol` via
+  OpenAI at `high`, explicit selection by ragesaq for PR #26, matrix 4.15.0.
+- Verdict: WARN, `charterVerdict: insufficient-evidence`. No charter blocker. The earlier high finding (the Lobby
+  image) is resolved at source.
+  1. Medium, OPERATOR DECISION (the charter leaves out the workstation build of the public browser generation, which
+     publishes with the local SDK and `--no-restore`): open, for ragesaq. Port's reading for the ruling: the
+     advisory's packages in that bundle (Components.Web, Forms, Validation) come from NuGet and are pinned at 10.0.16
+     by claim C1 whatever the SDK. The local SDK still decides the WebAssembly runtime pack (`Microsoft.NETCore.App`),
+     which the advisory does not name. Accepting would add an SDK version check to the publish script and the
+     hosting recipe.
+  2. Prerequisite (review charter contract section 9.9: no green evaluator report for the exact tree): open. Port
+     produces it for the next round, after the ruling, because accepting item 1 changes the tree.
+
 ## 2026-12-11: PR #26 ASP.NET Core 10.0.16, uncounted response before round 1
 
 - Record: [summary](patch-review-2026-12-11T10-00-00Z-allegiancecore-aspnet-r1-sol/summary.md), [receipt](patch-review-2026-12-11T10-00-00Z-allegiancecore-aspnet-r1-sol/receipt.md)
