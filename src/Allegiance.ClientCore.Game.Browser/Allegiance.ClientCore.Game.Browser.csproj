@@ -20,6 +20,7 @@
     <PackageReference Include="nkast.Xna.Framework.Storage" Version="4.3.9001" />
     <PackageReference Include="nkast.Xna.Framework.XR" Version="4.3.9001" />
     <PackageReference Include="nkast.Kni.Platform.Blazor.GL" Version="4.3.9001" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.16" />
     <ProjectReference Include="../Allegiance.Core.Browser/Allegiance.Core.Browser.csproj" />
   </ItemGroup>
   <ItemGroup>

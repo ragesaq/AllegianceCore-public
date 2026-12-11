@@ -1,0 +1,247 @@
+{
+ "base": {
+  "browserWasmPacks": {
+   "Microsoft.NETCore.App.Runtime.Mono.browser-wasm": "[10.0.15, 10.0.15]"
+  },
+  "browserWasmRestore": {
+   "codes": {
+    "NU1603": 0,
+    "NU1605": 0,
+    "NU1608": 0,
+    "NU1903": 2
+   },
+   "rc": 1
+  },
+  "commit": "f110c8fdb58787ec5b3fef5306aa3e9f7524db67",
+  "familyByProject": {
+   "src/Allegiance.ClientCore.Browser": {
+    "net10.0": {
+     "Microsoft.AspNetCore.App.Internal.Assets": "10.0.15",
+     "Microsoft.AspNetCore.Authorization": "10.0.10",
+     "Microsoft.AspNetCore.Components": "10.0.10",
+     "Microsoft.AspNetCore.Components.Analyzers": "10.0.10",
+     "Microsoft.AspNetCore.Components.Forms": "10.0.10",
+     "Microsoft.AspNetCore.Components.Web": "10.0.10",
+     "Microsoft.AspNetCore.Components.WebAssembly": "10.0.10",
+     "Microsoft.AspNetCore.Components.WebAssembly.DevServer": "10.0.10",
+     "Microsoft.AspNetCore.Metadata": "10.0.10",
+     "Microsoft.Extensions.Validation": "10.0.10",
+     "Microsoft.JSInterop": "10.0.10",
+     "Microsoft.JSInterop.WebAssembly": "10.0.10"
+    },
+    "net10.0/browser-wasm": {
+     "Microsoft.AspNetCore.App.Internal.Assets": "10.0.15",
+     "Microsoft.AspNetCore.Authorization": "10.0.10",
+     "Microsoft.AspNetCore.Components": "10.0.10",
+     "Microsoft.AspNetCore.Components.Analyzers": "10.0.10",
+     "Microsoft.AspNetCore.Components.Forms": "10.0.10",
+     "Microsoft.AspNetCore.Components.Web": "10.0.10",
+     "Microsoft.AspNetCore.Components.WebAssembly": "10.0.10",
+     "Microsoft.AspNetCore.Components.WebAssembly.DevServer": "10.0.10",
+     "Microsoft.AspNetCore.Metadata": "10.0.10",
+     "Microsoft.Extensions.Validation": "10.0.10",
+     "Microsoft.JSInterop": "10.0.10",
+     "Microsoft.JSInterop.WebAssembly": "10.0.10"
+    }
+   },
+   "src/Allegiance.ClientCore.Game.Browser": {
+    "net10.0": {
+     "Microsoft.AspNetCore.Authorization": "10.0.10",
+     "Microsoft.AspNetCore.Components": "10.0.10",
+     "Microsoft.AspNetCore.Components.Analyzers": "10.0.10",
+     "Microsoft.AspNetCore.Components.Forms": "10.0.10",
+     "Microsoft.AspNetCore.Components.Web": "10.0.10",
+     "Microsoft.AspNetCore.Metadata": "10.0.10",
+     "Microsoft.Extensions.Validation": "10.0.10",
+     "Microsoft.JSInterop": "10.0.10"
+    }
+   },
+   "src/Allegiance.Lobby": {
+    "net10.0": {
+     "Microsoft.AspNetCore.Authentication.Google": "10.0.11"
+    }
+   },
+   "tests/Allegiance.ClientCore.Game.Browser.Tests": {
+    "net10.0": {
+     "Microsoft.AspNetCore.Authorization": "10.0.10",
+     "Microsoft.AspNetCore.Components": "10.0.10",
+     "Microsoft.AspNetCore.Components.Analyzers": "10.0.10",
+     "Microsoft.AspNetCore.Components.Forms": "10.0.10",
+     "Microsoft.AspNetCore.Components.Web": "10.0.10",
+     "Microsoft.AspNetCore.Metadata": "10.0.10",
+     "Microsoft.Extensions.Validation": "10.0.10",
+     "Microsoft.JSInterop": "10.0.10"
+    }
+   },
+   "tests/Allegiance.Core.Tests": {
+    "net10.0": {
+     "Microsoft.AspNetCore.Authentication.Google": "10.0.11",
+     "Microsoft.AspNetCore.Mvc.Testing": "10.0.11",
+     "Microsoft.AspNetCore.TestHost": "10.0.11"
+    }
+   },
+   "tests/Allegiance.Lobby.Tests": {
+    "net10.0": {
+     "Microsoft.AspNetCore.Authentication.Google": "10.0.11",
+     "Microsoft.AspNetCore.Mvc.Testing": "10.0.11",
+     "Microsoft.AspNetCore.TestHost": "10.0.11"
+    }
+   }
+  },
+  "namedBelow10016OrMixed": [
+   "src/Allegiance.ClientCore.Browser net10.0 Microsoft.Extensions.Validation 10.0.10",
+   "src/Allegiance.ClientCore.Browser net10.0 Microsoft.AspNetCore.Components.Web 10.0.10",
+   "src/Allegiance.ClientCore.Browser net10.0 Microsoft.AspNetCore.Components.WebAssembly 10.0.10",
+   "src/Allegiance.ClientCore.Browser net10.0 Microsoft.AspNetCore.Components.WebAssembly.DevServer 10.0.10",
+   "src/Allegiance.ClientCore.Browser net10.0/browser-wasm Microsoft.Extensions.Validation 10.0.10",
+   "src/Allegiance.ClientCore.Browser net10.0/browser-wasm Microsoft.AspNetCore.Components.Web 10.0.10",
+   "src/Allegiance.ClientCore.Browser net10.0/browser-wasm Microsoft.AspNetCore.Components.WebAssembly 10.0.10",
+   "src/Allegiance.ClientCore.Browser net10.0/browser-wasm Microsoft.AspNetCore.Components.WebAssembly.DevServer 10.0.10",
+   "src/Allegiance.ClientCore.Game.Browser net10.0 Microsoft.Extensions.Validation 10.0.10",
+   "src/Allegiance.ClientCore.Game.Browser net10.0 Microsoft.AspNetCore.Components.Web 10.0.10",
+   "tests/Allegiance.ClientCore.Game.Browser.Tests net10.0 Microsoft.Extensions.Validation 10.0.10",
+   "tests/Allegiance.ClientCore.Game.Browser.Tests net10.0 Microsoft.AspNetCore.Components.Web 10.0.10"
+  ],
+  "sdk": "10.0.404",
+  "serverAotPacks": {
+   "Microsoft.AspNetCore.App.Runtime.linux-x64": "[10.0.15, 10.0.15]",
+   "Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64": "[10.0.15, 10.0.15]",
+   "Microsoft.NETCore.App.Runtime.linux-x64": "[10.0.15, 10.0.15]",
+   "runtime.win-x64.Microsoft.DotNet.ILCompiler": "[10.0.15, 10.0.15]"
+  },
+  "serverAotRestore": {
+   "codes": {
+    "NU1603": 0,
+    "NU1605": 0,
+    "NU1608": 0,
+    "NU1903": 0
+   },
+   "rc": 0
+  },
+  "solutionRestore": {
+   "codes": {
+    "NU1603": 0,
+    "NU1605": 0,
+    "NU1608": 0,
+    "NU1903": 3
+   },
+   "rc": 1
+  }
+ },
+ "head": {
+  "browserWasmPacks": {
+   "Microsoft.NETCore.App.Runtime.Mono.browser-wasm": "[10.0.15, 10.0.15]"
+  },
+  "browserWasmRestore": {
+   "codes": {
+    "NU1603": 0,
+    "NU1605": 0,
+    "NU1608": 0,
+    "NU1903": 0
+   },
+   "rc": 0
+  },
+  "commit": "f6c04ff55a449afe78d77392821155ee2e3b837c",
+  "familyByProject": {
+   "src/Allegiance.ClientCore.Browser": {
+    "net10.0": {
+     "Microsoft.AspNetCore.App.Internal.Assets": "10.0.15",
+     "Microsoft.AspNetCore.Authorization": "10.0.16",
+     "Microsoft.AspNetCore.Components": "10.0.16",
+     "Microsoft.AspNetCore.Components.Analyzers": "10.0.16",
+     "Microsoft.AspNetCore.Components.Forms": "10.0.16",
+     "Microsoft.AspNetCore.Components.Web": "10.0.16",
+     "Microsoft.AspNetCore.Components.WebAssembly": "10.0.16",
+     "Microsoft.AspNetCore.Components.WebAssembly.DevServer": "10.0.16",
+     "Microsoft.AspNetCore.Metadata": "10.0.16",
+     "Microsoft.Extensions.Validation": "10.0.16",
+     "Microsoft.JSInterop": "10.0.16",
+     "Microsoft.JSInterop.WebAssembly": "10.0.16"
+    },
+    "net10.0/browser-wasm": {
+     "Microsoft.AspNetCore.App.Internal.Assets": "10.0.15",
+     "Microsoft.AspNetCore.Authorization": "10.0.16",
+     "Microsoft.AspNetCore.Components": "10.0.16",
+     "Microsoft.AspNetCore.Components.Analyzers": "10.0.16",
+     "Microsoft.AspNetCore.Components.Forms": "10.0.16",
+     "Microsoft.AspNetCore.Components.Web": "10.0.16",
+     "Microsoft.AspNetCore.Components.WebAssembly": "10.0.16",
+     "Microsoft.AspNetCore.Components.WebAssembly.DevServer": "10.0.16",
+     "Microsoft.AspNetCore.Metadata": "10.0.16",
+     "Microsoft.Extensions.Validation": "10.0.16",
+     "Microsoft.JSInterop": "10.0.16",
+     "Microsoft.JSInterop.WebAssembly": "10.0.16"
+    }
+   },
+   "src/Allegiance.ClientCore.Game.Browser": {
+    "net10.0": {
+     "Microsoft.AspNetCore.Authorization": "10.0.16",
+     "Microsoft.AspNetCore.Components": "10.0.16",
+     "Microsoft.AspNetCore.Components.Analyzers": "10.0.16",
+     "Microsoft.AspNetCore.Components.Forms": "10.0.16",
+     "Microsoft.AspNetCore.Components.Web": "10.0.16",
+     "Microsoft.AspNetCore.Metadata": "10.0.16",
+     "Microsoft.Extensions.Validation": "10.0.16",
+     "Microsoft.JSInterop": "10.0.16"
+    }
+   },
+   "src/Allegiance.Lobby": {
+    "net10.0": {
+     "Microsoft.AspNetCore.Authentication.Google": "10.0.11"
+    }
+   },
+   "tests/Allegiance.ClientCore.Game.Browser.Tests": {
+    "net10.0": {
+     "Microsoft.AspNetCore.Authorization": "10.0.16",
+     "Microsoft.AspNetCore.Components": "10.0.16",
+     "Microsoft.AspNetCore.Components.Analyzers": "10.0.16",
+     "Microsoft.AspNetCore.Components.Forms": "10.0.16",
+     "Microsoft.AspNetCore.Components.Web": "10.0.16",
+     "Microsoft.AspNetCore.Metadata": "10.0.16",
+     "Microsoft.Extensions.Validation": "10.0.16",
+     "Microsoft.JSInterop": "10.0.16"
+    }
+   },
+   "tests/Allegiance.Core.Tests": {
+    "net10.0": {
+     "Microsoft.AspNetCore.Authentication.Google": "10.0.11",
+     "Microsoft.AspNetCore.Mvc.Testing": "10.0.11",
+     "Microsoft.AspNetCore.TestHost": "10.0.11"
+    }
+   },
+   "tests/Allegiance.Lobby.Tests": {
+    "net10.0": {
+     "Microsoft.AspNetCore.Authentication.Google": "10.0.11",
+     "Microsoft.AspNetCore.Mvc.Testing": "10.0.11",
+     "Microsoft.AspNetCore.TestHost": "10.0.11"
+    }
+   }
+  },
+  "namedBelow10016OrMixed": [],
+  "sdk": "10.0.404",
+  "serverAotPacks": {
+   "Microsoft.AspNetCore.App.Runtime.linux-x64": "[10.0.15, 10.0.15]",
+   "Microsoft.NETCore.App.Runtime.NativeAOT.linux-x64": "[10.0.15, 10.0.15]",
+   "Microsoft.NETCore.App.Runtime.linux-x64": "[10.0.15, 10.0.15]",
+   "runtime.win-x64.Microsoft.DotNet.ILCompiler": "[10.0.15, 10.0.15]"
+  },
+  "serverAotRestore": {
+   "codes": {
+    "NU1603": 0,
+    "NU1605": 0,
+    "NU1608": 0,
+    "NU1903": 0
+   },
+   "rc": 0
+  },
+  "solutionRestore": {
+   "codes": {
+    "NU1603": 0,
+    "NU1605": 0,
+    "NU1608": 0,
+    "NU1903": 0
+   },
+   "rc": 0
+  }
+ }
+}

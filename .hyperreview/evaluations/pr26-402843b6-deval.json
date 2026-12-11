@@ -1,0 +1,231 @@
+{
+  "schemaVersion": "hyperbuilder.evaluator-report/v1",
+  "runId": "eval-9884dda3187a",
+  "sprintId": "pr26-aspnet-10.0.16",
+  "sourceGeneratorResult": "unreported",
+  "evaluatorIdentity": {
+    "tool": "scripts/run_sprint_evaluation.py",
+    "toolSha256": "9bf43afc608fb2de3e03057e708e6760ff4bc7ab4596fbfa5102fb40ee7ffaa1",
+    "skillBaseline": "0.3.0",
+    "sourceCommit": "e23026a42724b851a4f1da7ba1ad53d13bf915d0",
+    "provenanceSource": {
+      "skillBaselineVersion": "package-metadata",
+      "sourceCommit": "package-metadata"
+    },
+    "toolByteBinding": "unverifiable"
+  },
+  "executionBinding": {
+    "adapterId": "argv-exec/v0",
+    "hostLauncher": "windows-job-object/v1",
+    "containmentGuard": "parent-kill-on-close-job",
+    "environmentPolicy": "minimal/v0",
+    "evidencePolicy": "digest-only/v1",
+    "passedEnvironment": [
+      "PATH",
+      "HOME",
+      "LANG",
+      "LC_ALL",
+      "TMPDIR",
+      "SYSTEMROOT",
+      "SYSTEMDRIVE",
+      "WINDIR",
+      "COMSPEC",
+      "PATHEXT",
+      "TEMP",
+      "TMP",
+      "USERPROFILE",
+      "APPDATA",
+      "LOCALAPPDATA",
+      "PROGRAMFILES",
+      "PROGRAMFILES(X86)",
+      "PROGRAMDATA"
+    ],
+    "baseCommit": "f110c8fdb58787ec5b3fef5306aa3e9f7524db67",
+    "evaluationHead": "402843b65cd77a9b4140a4a5b2b3cf2ad1a7b39f",
+    "executedIn": "isolated-worktree",
+    "timeoutSeconds": 3000,
+    "checkCatalog": {
+      "id": "hyperbuilder.evaluator-checks/v1",
+      "version": "1.2.0"
+    },
+    "declaration": {
+      "origin": "adhoc",
+      "sourceSha256": "b0502a8bdea508fc9fc35d50d28e949571e53c8fc59a79e18f7d56cd90f93c4b",
+      "sourceBytes": 1343,
+      "sourcePath": null,
+      "sourceResolvable": false,
+      "sourceBindingProblem": "declaration lives outside the evaluated repository"
+    },
+    "checkScope": [
+      "test-command",
+      "write-scope"
+    ],
+    "configDigest": "b85da4f143ca3d574f30e4b8e9cc46e037e068d68311634131f938041a1008a4",
+    "planAuthorityDigest": "d971d373c73ed638c2746b0b2532e4faa2860c5adb7f18d4f9f8cfa03879dc62"
+  },
+  "checks": [
+    {
+      "checkId": "commit-binding",
+      "status": "pass",
+      "diagnostic": "immutable pair bound: f110c8fdb..402843b65",
+      "terminationState": "not-launched",
+      "failClosedProof": {
+        "checkerSha256": "9bf43afc608fb2de3e03057e708e6760ff4bc7ab4596fbfa5102fb40ee7ffaa1",
+        "provenAt": "2026-12-11T18:57:14Z",
+        "method": "registered-fixture",
+        "diagnosticMatched": true
+      }
+    },
+    {
+      "checkId": "test-command[0]",
+      "status": "pass",
+      "diagnostic": "exit 0",
+      "command": [
+        "[exe-sha256:b99c82234581]",
+        "[arg-sha256:44575cf5b285,len:5]",
+        "[arg-sha256:0031f49c0be8,len:19]",
+        "[arg-sha256:2d938b7d6de5,len:23]",
+        "[arg-sha256:a7084fb03e52,len:16]"
+      ],
+      "exitCode": 0,
+      "terminationState": "exited",
+      "evidence": {
+        "evidencePolicy": "digest-only/v1",
+        "stdoutSha256": "68154ddb62d4a26d64753d383d4b05e46c91c7f263e313c258b34939561c3092",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdoutBytes": 111036,
+        "stderrBytes": 0
+      },
+      "failClosedProof": {
+        "checkerSha256": "9bf43afc608fb2de3e03057e708e6760ff4bc7ab4596fbfa5102fb40ee7ffaa1",
+        "provenAt": "2026-12-11T18:57:14Z",
+        "method": "registered-fixture",
+        "diagnosticMatched": true
+      }
+    },
+    {
+      "checkId": "test-command[1]",
+      "status": "pass",
+      "diagnostic": "exit 0",
+      "command": [
+        "[exe-sha256:b99c82234581]",
+        "[arg-sha256:9f86d081884c,len:4]",
+        "[arg-sha256:582d6cb60e68,len:84]",
+        "[arg-sha256:e48361209c25,len:10]",
+        "[arg-sha256:a7084fb03e52,len:16]"
+      ],
+      "exitCode": 0,
+      "terminationState": "exited",
+      "evidence": {
+        "evidencePolicy": "digest-only/v1",
+        "stdoutSha256": "19d523174605d8d39f305c189f225d631b153b45f0c8fa1616edea68a1f3b9d7",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdoutBytes": 401,
+        "stderrBytes": 0
+      },
+      "failClosedProof": {
+        "checkerSha256": "9bf43afc608fb2de3e03057e708e6760ff4bc7ab4596fbfa5102fb40ee7ffaa1",
+        "provenAt": "2026-12-11T18:57:14Z",
+        "method": "registered-fixture",
+        "diagnosticMatched": true
+      }
+    },
+    {
+      "checkId": "test-command[2]",
+      "status": "pass",
+      "diagnostic": "exit 0",
+      "command": [
+        "[exe-sha256:b99c82234581]",
+        "[arg-sha256:9f86d081884c,len:4]",
+        "[arg-sha256:684feedb2ff5,len:58]",
+        "[arg-sha256:e48361209c25,len:10]",
+        "[arg-sha256:a7084fb03e52,len:16]"
+      ],
+      "exitCode": 0,
+      "terminationState": "exited",
+      "evidence": {
+        "evidencePolicy": "digest-only/v1",
+        "stdoutSha256": "08705c7f7f81bda43f4350ccfc83f5ca056b88edd0dd0a3ade5d63c8968f87fe",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdoutBytes": 2116,
+        "stderrBytes": 0
+      },
+      "failClosedProof": {
+        "checkerSha256": "9bf43afc608fb2de3e03057e708e6760ff4bc7ab4596fbfa5102fb40ee7ffaa1",
+        "provenAt": "2026-12-11T18:57:14Z",
+        "method": "registered-fixture",
+        "diagnosticMatched": true
+      }
+    },
+    {
+      "checkId": "test-command[3]",
+      "status": "pass",
+      "diagnostic": "exit 0",
+      "command": [
+        "[exe-sha256:7be2f4d2c9bb]",
+        "[arg-sha256:4a7304d2797a,len:24]",
+        "[arg-sha256:0e9acbaea2b0,len:40]",
+        "[arg-sha256:b5180223165a,len:4]"
+      ],
+      "exitCode": 0,
+      "terminationState": "exited",
+      "evidence": {
+        "evidencePolicy": "digest-only/v1",
+        "stdoutSha256": "7974903cd2ca5c09af251dcbb70928f20c8a8b8ea5390a4da9d23c692aea8708",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdoutBytes": 34,
+        "stderrBytes": 0
+      },
+      "failClosedProof": {
+        "checkerSha256": "9bf43afc608fb2de3e03057e708e6760ff4bc7ab4596fbfa5102fb40ee7ffaa1",
+        "provenAt": "2026-12-11T18:57:14Z",
+        "method": "registered-fixture",
+        "diagnosticMatched": true
+      }
+    },
+    {
+      "checkId": "write-scope",
+      "status": "pass",
+      "diagnostic": "26 changed path(s) all within scope",
+      "terminationState": "not-launched",
+      "evidence": {
+        "changedPathCount": 26
+      },
+      "failClosedProof": {
+        "checkerSha256": "9bf43afc608fb2de3e03057e708e6760ff4bc7ab4596fbfa5102fb40ee7ffaa1",
+        "provenAt": "2026-12-11T18:57:14Z",
+        "method": "registered-fixture",
+        "diagnosticMatched": true
+      }
+    },
+    {
+      "checkId": "harness-declaration",
+      "status": "pass",
+      "diagnostic": "4 test command(s) declared",
+      "terminationState": "not-launched",
+      "failClosedProof": {
+        "method": "unproven",
+        "diagnosticMatched": false,
+        "checkerSha256": "9bf43afc608fb2de3e03057e708e6760ff4bc7ab4596fbfa5102fb40ee7ffaa1",
+        "provenAt": "2026-12-11T18:59:57Z"
+      }
+    },
+    {
+      "checkId": "absence-guard",
+      "status": "pass",
+      "diagnostic": "no absence-permitting guards added in 26 changed path(s)",
+      "terminationState": "not-launched",
+      "failClosedProof": {
+        "method": "unproven",
+        "diagnosticMatched": false,
+        "checkerSha256": "9bf43afc608fb2de3e03057e708e6760ff4bc7ab4596fbfa5102fb40ee7ffaa1",
+        "provenAt": "2026-12-11T18:59:57Z"
+      }
+    }
+  ],
+  "verdict": "green",
+  "findings": [],
+  "residualRisk": [
+    "declared check scope excluded: binding-rederivation, change-accounting, regeneration-idempotence"
+  ]
+}
