@@ -4,6 +4,23 @@ One folder per cross-family review, newest first. Each folder holds the reviewer
 `receipt.md`. The reviewer's activity logs and wrapper state stay on the reviewing host (`GROUND_RULES.md` rule 3), and
 `.gitignore` keeps them out. The route is set in `AGENTS.md`, "Cross-family review route".
 
+## 2026-12-11: PR #26 ASP.NET Core 10.0.16, round 2 (chartered)
+
+- Record: [summary](patch-review-2026-12-11T13-00-00Z-allegiancecore-aspnet-round2/summary.md), [receipt](patch-review-2026-12-11T13-00-00Z-allegiancecore-aspnet-round2/receipt.md)
+- The committed summary is the reviewer's text, unchanged. The receipt is Port's path-free record of the launch.
+- Chartered delta review of `f110c8fd..acc31c9a`, head `acc31c9`, tree `f963f6b`, charter
+  [`charters/aspnet-10.0.16.md`](charters/aspnet-10.0.16.md) sha256 `c27ed89b6c9aec3a` (unchanged). Reviewer
+  `gpt-6.2-sol` via OpenAI at `high`, explicit selection by ragesaq for PR #26, matrix 4.15.0.
+- Verdict: WARN, `charterVerdict: insufficient-evidence`. No charter blocker, no new finding. An evidence hold, not a
+  repair round.
+  1. HR-26-01: closed as declined by ragesaq.
+  2. Section 9.9 evaluator prerequisite: met by
+     [`evaluations/pr26-a675b751-deval.json`](evaluations/pr26-a675b751-deval.json); `deval verify` valid and green.
+  3. Exact-head CI: build-and-test passed on `acc31c9a` at 16:54:05Z, after the review launched.
+  4. Open evidence: the resolved package versions for claims C1 to C3, and runtime-pack evidence from the in-scope
+     SDK 10.0.405 publish paths (Browser container, Server native AOT, release packaging) for claims C4 and C5.
+     Port gathers it, then requests a recheck of this head.
+
 ## 2026-12-11: PR #26 ASP.NET Core 10.0.16, round 1 (chartered)
 
 - Record: [summary](patch-review-2026-12-11T11-00-00Z-allegiancecore-aspnet-round1/summary.md), [receipt](patch-review-2026-12-11T11-00-00Z-allegiancecore-aspnet-round1/receipt.md)
