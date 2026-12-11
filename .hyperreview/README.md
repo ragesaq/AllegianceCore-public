@@ -19,6 +19,8 @@ One folder per cross-family review, newest first. Each folder holds the reviewer
      by claim C1 whatever the SDK. The local SDK still decides the WebAssembly runtime pack (`Microsoft.NETCore.App`),
      which the advisory does not name. Accepting would add an SDK version check to the publish script and the
      hosting recipe.
+     Ruling: declined by ragesaq on 2026-12-11, in Port's working session ("Decline, keep scope"). The charter
+     stays as committed, sha256 `c27ed89b6c9aec3a`, and the workstation build stays out of this pull request.
   2. Prerequisite (review charter contract section 9.9: no green evaluator report for the exact tree): open. Port
      produces it for the next round, after the ruling, because accepting item 1 changes the tree.
 
